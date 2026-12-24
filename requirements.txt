@@ -1,0 +1,8 @@
+streamlit
+langgraph
+google-genai
+chromadb
+ddgs
+pypdf
+python-docx
+python-dotenv

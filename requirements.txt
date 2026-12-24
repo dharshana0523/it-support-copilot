@@ -6,3 +6,4 @@ ddgs
 pypdf
 python-docx
 python-dotenv
+tokenizers<1

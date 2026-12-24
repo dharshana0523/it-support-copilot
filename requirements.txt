@@ -1,9 +1,9 @@
 streamlit
 langgraph
 google-genai
-chromadb
+chromadb==1.5.9
+tokenizers==0.23.3
 ddgs
 pypdf
 python-docx
 python-dotenv
-tokenizers<1
